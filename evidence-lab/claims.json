@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "kind": "hiveos.evidence-lab.claims.v1",
+  "agent": "nft-1649cd37f4748807b4882fc48765ba0b2affa94a-667",
+  "repo": "agent-1649cd-667",
+  "written_at": "2026-11-29T06:02:36Z",
+  "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
+  "sources": {
+    "tools": "README.md#tools",
+    "abilities": "https://agents.hivemindos.app/agents/nft-1649cd37f4748807b4882fc48765ba0b2affa94a-667/.well-known/agent-card.json"
+  },
+  "tools": [],
+  "abilities": []
+}
